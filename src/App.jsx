@@ -16,7 +16,7 @@ export default function App() {
 
         <div className="mt-8">
           <button className="px-8 py-3 bg-white text-purple-700 font-bold rounded-full shadow-lg hover:scale-110 hover:bg-purple-100 transition duration-300">
-            Welcome
+            Welcome guys
           </button>
         </div>
 
